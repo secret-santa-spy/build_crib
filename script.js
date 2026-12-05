@@ -19,12 +19,12 @@ const missions = [
     done: "Three wise men bring their gifts.",
     qs: [
       { q: "Which three gifts did the wise men bring?", o: ["Gold, frankincense and myrrh", "Silver, silk and spices", "Bread, wine and oil"], a: 0 },
-      { q: "The Best Give we can give is ", o: ["The most expensive one", "Our time and love", "Nothing at all"], a: 1 } ] },
+      { q: "The Best Gift we can give is ", o: ["The most expensive one", "Our time and love", "Nothing at all"], a: 1 } ] },
   { day: 5, piece: "angels", title: "Angels singing glory", blurb: "Fill the sky with angels.",
     done: "The angels are singing.",
     qs: [
       { q: "What did the angels sing?", o: ["Glory to God in the highest", "Happy birthday", "Rest in the valley"], a: 0 },
-      { q: "The manger remonds us that greatness can come in ", o: ["Castles", "Humble beginnings", "Palaces"], a: 1 } ] }
+      { q: "The manger reminds us that greatness can come in ", o: ["Castles", "Humble beginnings", "Palaces"], a: 1 } ] }
 ];
 
 const $ = id => document.getElementById(id);
