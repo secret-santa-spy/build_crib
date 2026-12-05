@@ -5,22 +5,22 @@ const missions = [
     qs: [
       {  q: "In which town was Jesus born?", o: ["Nazareth", "Bethlehem", "Jerusalem"], a: 1 },
       {  q: "What does the star remind us to do at Christmas", o: ["Sleep early", "Share our Gifts", "Follow the light of kindness"], a: 2 } ] },
-  { day: 5, piece: "straw", title: "Soft straw for the manger", blurb: "Make a warm bed for the baby.",
+  { day: 10, piece: "straw", title: "Soft straw for the manger", blurb: "Make a warm bed for the baby.",
     done: "Straw fills the manger",
     qs: [
       { q: "What is a manger?", o: ["A feeding trough for animals", "A kind of lantern", "A shepherd's staff"], a: 0 },
       { q: "The Straw teaches us to make room for ?", o: ["Only Friends", "Toys", "Everyone even strangers"], a: 2 } ] },
-  { day: 5, piece: "shepherds", title: "The faithful shepherd", blurb: "Call the shepherds from the fields.",
+  { day:15, piece: "shepherds", title: "The faithful shepherd", blurb: "Call the shepherds from the fields.",
     done: "The shepherds have arrived with their sheep.",
     qs: [
       { q: "What were the shepherds doing when the angel appeared?", o: ["Sleeping at home", "Watching their flocks at night", "Selling wool at market"], a: 1 },
       { q: "What did the angel tell them first?", o: ["Do not be afraid", "Hurry home", "Stay very quiet"], a: 0 } ] },
-  { day: 5, piece: "wise", title: "Gifts of the wise men", blurb: "Welcome the travellers.",
+  { day: 20, piece: "wise", title: "Gifts of the wise men", blurb: "Welcome the travellers.",
     done: "Three wise men bring their gifts.",
     qs: [
       { q: "Which three gifts did the wise men bring?", o: ["Gold, frankincense and myrrh", "Silver, silk and spices", "Bread, wine and oil"], a: 0 },
       { q: "The Best Gift we can give is ", o: ["The most expensive one", "Our time and love", "Nothing at all"], a: 1 } ] },
-  { day: 5, piece: "angels", title: "Angels singing glory", blurb: "Fill the sky with angels.",
+  { day: 24, piece: "angels", title: "Angels singing glory", blurb: "Fill the sky with angels.",
     done: "The angels are singing.",
     qs: [
       { q: "What did the angels sing?", o: ["Glory to God in the highest", "Happy birthday", "Rest in the valley"], a: 0 },
