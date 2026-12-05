@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build the Crib for Jesus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lights" aria-hidden="true"></div>
+<header class="intro">
+  <div class="titlebar">
+    <span aria-hidden="true"></span>
+    <h1>Build the Crib for Jesus</h1>
+    <button id="reset" class="reset" type="button">Reset</button>
+  </div>
+  <p>Hi Charlotte! Help prepare the manger for Baby Jesus by completing daily Christmas missions.</p>
+</header>
+<svg class="tree left" viewBox="0 0 120 220" aria-hidden="true"><use href="#tree"/></svg>
+<svg class="tree right" viewBox="0 0 120 220" aria-hidden="true"><use href="#tree"/></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="tree">
+    <rect x="52" y="190" width="16" height="26" fill="#5b3d26"/>
+    <path d="M60 60 L100 120 H20Z" fill="#1f6b4a"/><path d="M60 95 L108 160 H12Z" fill="#256f4f"/><path d="M60 130 L116 198 H4Z" fill="#2b7a58"/>
+    <path d="M60 20 L66 38 L85 38 L70 49 L76 67 L60 56 L44 67 L50 49 L35 38 L54 38Z" fill="#ffe27a"/>
+    <g class="orn"><circle cx="48" cy="112" r="4" fill="#d6404f"/><circle cx="76" cy="150" r="4" fill="#ffe27a"/><circle cx="36" cy="165" r="4" fill="#d6404f"/><circle cx="64" cy="182" r="4" fill="#f4efe6"/><circle cx="88" cy="185" r="4" fill="#d6404f"/><circle cx="62" cy="86" r="3.5" fill="#ffe27a"/></g>
+  </g>
+</defs></svg>
+
+<main>
+  <figure class="scene" aria-label="The stable, filling up as you finish missions">
+    <svg viewBox="0 0 600 360" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2a0710"/><stop offset="1" stop-color="#7a1a2a"/>
+        </linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#fff2b8"/><stop offset="1" stop-color="#fff2b8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="600" height="360" fill="url(#sky)"/>
+      <g fill="#fff" opacity=".7">
+        <circle cx="60" cy="50" r="1.5"/><circle cx="140" cy="110" r="1"/><circle cx="520" cy="60" r="1.5"/>
+        <circle cx="470" cy="130" r="1"/><circle cx="330" cy="30" r="1"/><circle cx="90" cy="180" r="1"/>
+      </g>
+      <path d="M0 290 Q150 240 300 280 T600 270 V360 H0Z" fill="#3a0b15"/>
+      <rect y="300" width="600" height="60" fill="#250610"/>
+
+      <!-- stable -->
+      <g>
+        <rect x="205" y="150" width="12" height="150" fill="#5b3d26"/>
+        <rect x="383" y="150" width="12" height="150" fill="#5b3d26"/>
+        <path d="M185 160 L300 95 L415 160Z" fill="#7a5233"/>
+        <path d="M185 160 L300 95 L415 160" fill="none" stroke="#4a301c" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="217" y="165" width="166" height="135" fill="#e9b45a" opacity=".13"/>
+        <!-- manger -->
+        <path d="M240 255 H360 L346 292 H254Z" fill="#8a5b36"/>
+        <rect x="250" y="292" width="8" height="12" fill="#5b3d26"/><rect x="342" y="292" width="8" height="12" fill="#5b3d26"/>
+        <path d="M240 255 H360" stroke="#5b3d26" stroke-width="5" stroke-linecap="round"/>
+      </g>
+
+      <g id="star" class="piece" style="transform-origin:300px 70px">
+        <circle cx="300" cy="70" r="46" fill="url(#glow)"/>
+        <path d="M300 44 L306 64 L327 64 L310 76 L317 97 L300 84 L283 97 L290 76 L273 64 L294 64Z" fill="#ffe27a"/>
+      </g>
+
+      <g id="straw" class="piece">
+        <g stroke="#e8b84a" stroke-width="3" stroke-linecap="round">
+          <path d="M252 252 L276 238"/><path d="M262 254 L296 234"/><path d="M280 252 L318 236"/>
+          <path d="M300 253 L338 238"/><path d="M322 252 L350 240"/><path d="M258 248 L290 242"/><path d="M310 247 L344 246"/>
+        </g>
+        <ellipse cx="300" cy="244" rx="30" ry="12" fill="#f4efe6"/>
+        <circle cx="300" cy="232" r="10" fill="#e8b890"/>
+        <path d="M290 230 Q300 220 310 230" fill="none" stroke="#f4efe6" stroke-width="4"/>
+      </g>
+
+      <g id="shepherds" class="piece">
+        <g fill="#7b4b2a"><rect x="95" y="215" width="22" height="55" rx="9"/><rect x="140" y="225" width="20" height="45" rx="9"/></g>
+        <circle cx="106" cy="205" r="10" fill="#e8b890"/><circle cx="150" cy="215" r="9" fill="#e8b890"/>
+        <path d="M94 200 Q106 188 118 200Z" fill="#c9553d"/><path d="M139 210 Q150 199 161 210Z" fill="#3f7f8c"/>
+        <path d="M82 275 V200 q0 -10 10 -8" fill="none" stroke="#a97c50" stroke-width="3"/>
+        <ellipse cx="185" cy="268" rx="20" ry="13" fill="#f4efe6"/><circle cx="203" cy="262" r="7" fill="#33304a"/>
+      </g>
+
+      <g id="wise" class="piece">
+        <g><rect x="428" y="215" width="22" height="55" rx="9" fill="#6b3a7a"/><circle cx="439" cy="205" r="10" fill="#c58b62"/><path d="M428 200 l5 -12 6 6 6 -6 5 12Z" fill="#ffd45a"/><rect x="437" y="228" width="12" height="10" fill="#ffd45a"/></g>
+        <g><rect x="470" y="225" width="22" height="45" rx="9" fill="#2f6d5e"/><circle cx="481" cy="215" r="9" fill="#8a5a3a"/><path d="M471 211 l4 -10 6 5 6 -5 4 10Z" fill="#ffd45a"/><rect x="474" y="238" width="14" height="9" rx="3" fill="#d8c8a0"/></g>
+        <g><rect x="512" y="232" width="20" height="38" rx="9" fill="#a8453a"/><circle cx="522" cy="222" r="8" fill="#e8b890"/><path d="M514 218 l4 -9 5 5 5 -5 3 9Z" fill="#ffd45a"/><rect x="516" y="244" width="12" height="9" rx="2" fill="#b57a5c"/></g>
+      </g>
+
+      <g id="angels" class="piece">
+        <g fill="#fff"><g transform="translate(150 75)"><path d="M-22 6 Q-10 -14 0 0 Q10 -14 22 6 Q10 14 0 12 Q-10 14 -22 6Z" opacity=".8"/><circle cy="-8" r="7" fill="#f6e1c8"/><path d="M-7 4 H7 L10 34 H-10Z"/></g>
+        <g transform="translate(450 70)"><path d="M-22 6 Q-10 -14 0 0 Q10 -14 22 6 Q10 14 0 12 Q-10 14 -22 6Z" opacity=".8"/><circle cy="-8" r="7" fill="#f6e1c8"/><path d="M-7 4 H7 L10 34 H-10Z"/></g>
+        <g transform="translate(215 40) scale(.8)"><path d="M-22 6 Q-10 -14 0 0 Q10 -14 22 6 Q10 14 0 12 Q-10 14 -22 6Z" opacity=".8"/><circle cy="-8" r="7" fill="#f6e1c8"/><path d="M-7 4 H7 L10 34 H-10Z"/></g></g>
+        <g fill="none" stroke="#ffe27a" stroke-width="2"><ellipse cx="150" cy="63" rx="8" ry="2.5"/><ellipse cx="450" cy="58" rx="8" ry="2.5"/><ellipse cx="215" cy="35" rx="7" ry="2"/></g>
+      </g>
+    </svg>
+    <figcaption id="sceneCaption">The manger is empty. Start with the first mission.</figcaption>
+  </figure>
+
+  <section class="missions">
+    <ol id="cards" class="cards" aria-label="Missions"></ol>
+    <div id="panel" class="panel" aria-live="polite"></div>
+    <button id="celebrate" class="celebrate" hidden>Celebrate Christmas</button>
+  </section>
+</main>
+
+<footer id="noteFooter" hidden>
+  <div class="note">
+    <h2>A note for you</h2>
+    <p id="noteText">Charlotte, Merry Christmas! 🎄❤️ So excited! See you today after Mass. Lots of love, your Secret Santa! 🎅🎁</p>
+  </div>
+</footer>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
